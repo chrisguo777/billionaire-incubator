@@ -506,7 +506,7 @@ export default function Page() {
   return (
     <main>
       <h1>
-        Resume Agent · Demo v0 {mode && <span className={`mode ${!providerConfigured ? "mock" : mode}`}>{mode === "live" ? providerConfigured ? `LIVE · ${providerLabel}` : `${provider === "openai-compatible" ? "OpenAI 兼容接口" : "Anthropic API"} · 待配置` : "MOCK · 使用内置示例逻辑"}</span>}
+        Resume Generator · v1.0 {mode && <span className={`mode ${!providerConfigured ? "mock" : mode}`}>{mode === "live" ? providerConfigured ? `LIVE · ${providerLabel}` : `${provider === "openai-compatible" ? "OpenAI 兼容接口" : "Anthropic API"} · 待配置` : "MOCK · 使用内置示例逻辑"}</span>}
       </h1>
       <p className="sub">
         CV + JD → 解析 → JD 匹配 → 缺口检测 → 针对性追问 → 选材排序 → 改写 → 定制简历。只有「已确认」的事实才会进入简历。

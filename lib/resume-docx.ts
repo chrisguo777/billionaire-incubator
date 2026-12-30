@@ -84,7 +84,7 @@ export async function buildDocx(doc: ResumeDoc, scale = 1): Promise<Blob> {
   }
 
   const document = new Document({
-    creator: "Resume Agent Demo",
+    creator: "Resume Generator",
     title: doc.title,
     numbering: {
       config: [

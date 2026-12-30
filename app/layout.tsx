@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import "./globals.css";
 
-export const metadata = { title: "Resume Agent Demo" };
+export const metadata = { title: "Resume Generator" };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
