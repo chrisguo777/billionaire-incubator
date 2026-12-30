@@ -24,6 +24,25 @@ The app is a fixed workflow, not an autonomous agent. The code decides every ste
 - Stateless backend: all state lives in the browser
 - Word export with `docx`; resume upload from PDF (`unpdf`), Word (`mammoth`) and plain text
 
+## Run it locally
+
+You need [Node.js](https://nodejs.org) 20.9 or newer.
+
+```bash
+git clone https://github.com/chrisguo777/billionaire-incubator.git
+cd billionaire-incubator
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+**Without an API key**, the app runs in mock mode: it ignores your input and always shows built-in sample data, so you can click through the whole flow for free.
+
+**To use it on a real resume**, copy `.env.example` to `.env.local`, set `ANTHROPIC_API_KEY`, and restart `npm run dev`. You pay your model provider for each run, and the resume text is sent to that provider. `.env.example` also shows how to connect other models. Git ignores `.env.local`, so your key stays on your computer.
+
+The app has not been deployed. Read the known issues in [CHANGELOG.md](CHANGELOG.md) before putting it on a public server.
+
 ## Current limitations
 
 This is a working prototype, tested on a small number of resumes.
