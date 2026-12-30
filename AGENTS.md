@@ -1,6 +1,6 @@
 # Billionaire Incubator
 
-AI 简历 Agent 项目，v1.0 由四人团队在 2026 年 9–11 月完成，每个人的贡献见 `README.md`。团队协作阶段已于 2026 年 11 月结束，本仓库是公开的 v1.0 版本。流程设计见 `docs/workflow-v1.md`，经历库 schema 草案见 `docs/schema-v1.md`。
+AI 简历生成工具（Resume Generator），v1.0 由四人团队在 2026 年 9–11 月完成，每个人的贡献见 `README.md`。团队协作阶段已于 2026 年 11 月结束，本仓库是公开的 v1.0 版本。流程设计见 `docs/workflow-v1.md`，经历库 schema 草案见 `docs/schema-v1.md`。
 
 本文件是所有 AI 助手（Claude Code、Codex 等）共用的项目说明；Claude Code 通过 `CLAUDE.md` 引入本文件。个人协作习惯放在自己电脑上的用户级配置里，不写进仓库。
 
@@ -15,7 +15,7 @@ AI 简历 Agent 项目，v1.0 由四人团队在 2026 年 9–11 月完成，每
 
 ## 要点
 
-- 本项目是 AI 简历 Agent；原则：**AI 只能扩展表达，不能扩展事实**；简历只用"已确认"的事实；缺口状态由代码规则判断。
+- 本项目是 AI 简历生成工具（Resume Generator）；原则：**AI 只能扩展表达，不能扩展事实**；简历只用"已确认"的事实；缺口状态由代码规则判断。
 - 用中文回复；提到流程步骤或字段时带上名字和一句话解释，不要只用编号。
 - 没有用户明确要求，不要 commit、不要 push、不要安装额外依赖。
 - 不要把 API key 写进任何会被提交的文件；key 只放在 `.env.local`。不要读取 `.env.local` 的内容，需要确认配置时只看变量名，不显示值。
