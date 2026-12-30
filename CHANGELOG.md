@@ -3,6 +3,16 @@
 按日期记录每次合并进 `main` 的改动。每条写清：新增了什么、修复了什么、验证到什么程度、还剩哪些已知问题。
 每次合并 PR 后，在最上面加一段，并附上 PR 编号。
 
+## 2026-12-29（合并 PR #40：名称改为 Resume Generator）
+
+Paxton 的 PR。
+
+### 改动
+- README 标题、浏览器标签页标题、导出 Word 的作者信息，从「Resume Agent」改为「Resume Generator」；网页顶部从「Resume Agent · Demo v0」改为「Resume Generator · v1.0」。本项目是固定流程，不是自主 agent，旧名字和 README 正文对不上。只改了文字，功能没有变化。
+
+### 验证
+- `tsc --noEmit` 通过。`tests/` 下 12 个脚本通过 11 个，`experience-discovery.cjs` 按已知问题 13 预期失败。没有在浏览器里看过页面。
+
 ## 2026-11-23（合并 PR #39：README 贡献名单补到 #38）
 
 ### 改动
