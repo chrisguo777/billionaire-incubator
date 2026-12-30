@@ -1,4 +1,4 @@
-# Billionaire Incubator · Resume Agent
+# Billionaire Incubator · Resume Generator
 
 An AI resume assistant that tailors a resume to a specific job without inventing anything. Its rule is simple: **the AI may improve how your experience is worded, but it may not add facts you never stated.**
 
